@@ -1,0 +1,17 @@
+{
+ "name": "wslb_mentornet",
+ "group": "WSL_B",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, above cross entropy on the noisy labels",
+ "metric": "clean test top-1 (36 classes)",
+ "value": 0.8813,
+ "chance": 0.8285,
+ "first10_loss": 2.71999,
+ "last10_loss": 0.11045,
+ "gpu_h": 0.02,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-28 07:36",
+ "notes": "MentorNet-PD (Jiang et al. 2018), predefined curriculum: sample weight 1 if its loss is below the EMA (0.9) of the batch 60th-percentile loss, else 0; 10 % burn-in with all samples; actual label noise 0.391; 4000 steps; seed 777"
+}
